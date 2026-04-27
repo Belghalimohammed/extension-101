@@ -1,0 +1,6 @@
+{
+  "name": "The Ultimate Browser Toolkit",
+  "description": "A multi-purpose Chrome extension for tab management, snippets, and browser utilities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
